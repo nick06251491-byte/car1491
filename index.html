@@ -133,7 +133,6 @@ function renderShell(){
    (s.phone?'<div><dt>電話</dt><dd class="num">'+(tel?'<a class="plain" href="'+esc(tel)+'">'+esc(s.phone)+'</a>':esc(s.phone))+'</dd></div>':'')+
    (ln?'<div><dt>LINE</dt><dd><a href="'+esc(ln)+'" target="_blank" rel="noopener noreferrer">加 LINE 詢問</a></dd></div>':'')+
    (s.hours?'<div><dt>服務時間</dt><dd>'+esc(s.hours)+'</dd></div>':'')+
-   (s.address?'<div><dt>展示中心</dt><dd>'+esc(s.address)+'</dd></div>':'')+
    '</dl></div></section></main><footer><div class="wrap">本網站為車輛展示頁，內容僅供參考，實際車況與價格以現場為準。</div></footer>'+
    '<nav class="tabbar" aria-label="主選單"><button type="button" data-act="tab" data-t="cars" aria-current="true">'+TAB_ICON.cars+'<span>車輛</span></button>'+
    '<button type="button" data-act="favview" aria-pressed="false" class="tfav">'+HEART+'<span>收藏 <em class="num" data-favn>0</em></span></button>'+
